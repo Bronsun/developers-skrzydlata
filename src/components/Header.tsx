@@ -44,7 +44,7 @@ export default function Header() {
 
   const navigationItems = [
     { label: 'Nieruchomości', href: '/properties' },
-    { label: 'Apartamenty Arturówek', href: '/skrzydlata' },
+  
     { label: 'O inwestycji', href: '/#o-inwestycji' },
     { label: 'Lokalizacja', href: '/#lokalizacja' },
     { label: 'Dostępne domy', href: '/#dostepne-domy' },
