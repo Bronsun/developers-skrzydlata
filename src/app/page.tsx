@@ -109,8 +109,6 @@ export default function HomePage() {
         <MapLocationSection />
         <SurroundingsImageSection />
         <AvailableHousesSection 
-          houseProperties={houseProperties} 
-          formatPrice={formatPrice} 
         />
         <TestimonialsSection />
         <ContactSection developerInfo={developerInfo} />
