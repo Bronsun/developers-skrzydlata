@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# Specific rules for search engine bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block access to admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /dashboard/
+
+# Allow important pages
+Allow: /properties/
+Allow: /properties/*
+
+# Sitemap
+Sitemap: https://budhaus.pl/sitemap.xml
+
+# Host directive (Google specific)
+Host: https://budhaus.pl

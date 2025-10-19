@@ -1,0 +1,11 @@
+export { AnimatedSection } from "./AnimatedSection";
+export { HeroSection } from "./HeroSection";
+export { LocationSection } from "./LocationSection";
+export { InvestmentFeaturesSection } from "./InvestmentFeaturesSection";
+export { InvestmentImageSection } from "./InvestmentImageSection";
+export { MapLocationSection } from "./MapLocationSection";
+export { SurroundingsImageSection } from "./SurroundingsImageSection";
+export { AvailableHousesSection } from "./AvailableHousesSection";
+export { TestimonialsSection } from "./TestimonialsSection";
+export { ContactSection } from "./ContactSection";
+export { FooterSection } from "./FooterSection";

@@ -1,0 +1,15 @@
+1. Pola formularza dodawania nieruchomosci powinny byc zalezne od wybranego typu nieruchomosci
+2. czemu nie podswietla na czerwono bledow w formularzach
+✅ ROZWIĄZANE: na zapisz niech bedzie loader na przycisku i jak blad to alert i pozostanie na stronie w celu poprawy formukarza
+4. Nieruchomosc na wynajem gdzies na poczatek formularza (select)
+5. Dodanie zdjec i wybor z nich glownego zamiast glowne dodanie osobno
+✅ ROZWIĄZANE: Panel zarzadzania uzytkownikami + role
+✅ ROZWIĄZANE: Jeden skrypt do setupowania bazy (complete_setup.sql) i do dropowania całości (drop_all.sql)
+7. strony /admin powinny byc dostepne tylko po zalogowaniu
+✅ ROZWIĄZANE: Dodano stronę szczegółów nieruchomości /properties/[id] z historią cen
+✅ ROZWIĄZANE: Poprawiono kafelki statystyk na admin dashboard - usunięto hover, wycentrowano, pogrubiono tytuły (nie cyfry)
+✅ ROZWIĄZANE: Dodano walidację, error messages i alerty dla wszystkich formularzy (inwestycje + nieruchomości)
+
+A. Wysylanie maili -> XML na otwarte dane
+B. Raportowanie
+C. Integracje
