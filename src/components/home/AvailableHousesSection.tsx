@@ -32,28 +32,13 @@ export const AvailableHousesSection = () => {
       city: "Łódź",
       type: "mieszkanie",
       floor_area: 92,
-      price_per_sqm: 11848,
-      price_total: 1090000,
+      price_per_sqm: 12500,
+      price_total: 1150000,
       status: "available",
       image: img1,
       slug: "nowe-mieszkanie-baluty-2-ul-skrzydlata-27-keq-665",
       updated: "18.10.2025"
     },
-    {
-      id: "NFJ-524",
-      name: "Nowe mieszkanie Bałuty",
-      address: "ul. Skrzydlata 27",
-      district: "Bałuty",
-      city: "Łódź",
-      type: "mieszkanie",
-      floor_area: 95,
-      price_per_sqm: 10505,
-      price_total: 998000,
-      status: "available",
-      image: img2,
-      slug: "nowe-mieszkanie-baluty-ul-skrzydlata-27-nfj-524",
-      updated: "18.10.2025"
-    }
   ];
 
   const formatPrice = (price: number) =>

@@ -5,6 +5,9 @@ import { db } from '@/lib/supabase';
 import { Property, Investment } from '@/types';
 import { generatePropertySlug, isValidPropertySlug } from '@/utils/slugs';
 
+// Enable ISR with revalidation every 60 seconds
+export const revalidate = 60;
+
 // UUID validation function
 const isUUID = (str: string): boolean => {
   const uuidRegex = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
