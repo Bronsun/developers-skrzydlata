@@ -36,7 +36,7 @@ export const AvailableHousesSection = () => {
       price_total: 1150000,
       status: "available",
       image: img1,
-      slug: "nowe-mieszkanie-baluty-2-ul-skrzydlata-27-keq-665",
+      slug: "nowe-mieszkanie-na-balutach-przy-lagiewnikach-ul-skrzydlata-27-keq-665",
       updated: "18.10.2025"
     },
   ];
